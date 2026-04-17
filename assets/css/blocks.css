@@ -1,0 +1,5 @@
+/**
+ * flair — Block Editor Styles
+ */
+.editor-styles-wrapper { font-family: 'Plus Jakarta Sans', sans-serif; }
+.flair-card, .flair-service-v2, .flair-testi-card { border: 1px solid rgba(0,0,0,0.08); }

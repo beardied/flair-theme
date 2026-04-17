@@ -1,0 +1,22 @@
+{
+    "$schema": "https://schemas.wp.org/wp/6.5/block.json",
+    "apiVersion": 3,
+    "name": "flair/testimonial-carousel",
+    "version": "1.0.0",
+    "title": "Testimonial Carousel",
+    "category": "flair",
+    "icon": "format-quote",
+    "description": "Auto-rotating testimonial cards with manual controls.",
+    "attributes": {
+        "testimonials": {
+            "type": "array",
+            "default": [
+                {"quote":"Amazing service from start to finish.","author":"Verified Client","rating":5},
+                {"quote":"Professional, prompt and reliable.","author":"JACKSONS","rating":5}
+            ]
+        }
+    },
+    "supports": { "color": { "background": true, "text": true }, "spacing": { "padding": true, "margin": true } },
+    "render": "file:./render.php",
+    "script": "file:./carousel.js"
+}

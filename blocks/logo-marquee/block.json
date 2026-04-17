@@ -1,0 +1,15 @@
+{
+    "$schema": "https://schemas.wp.org/wp/6.5/block.json",
+    "apiVersion": 3,
+    "name": "flair/logo-marquee",
+    "version": "1.0.0",
+    "title": "Logo Marquee",
+    "category": "flair",
+    "icon": "slides",
+    "description": "Infinite scrolling logo/trust bar.",
+    "attributes": {
+        "items": { "type": "array", "default": ["Vaillant","Worcester","Reznor","Streb","Remeha"] }
+    },
+    "supports": { "color": { "background": true, "text": true } },
+    "render": "file:./render.php"
+}

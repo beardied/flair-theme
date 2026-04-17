@@ -1,0 +1,15 @@
+{
+    "$schema": "https://schemas.wp.org/wp/6.5/block.json",
+    "apiVersion": 3,
+    "name": "flair/hero-text",
+    "version": "1.0.0",
+    "title": "Hero Scramble Text",
+    "category": "flair",
+    "icon": "editor-textcolor",
+    "description": "Animated headline with scramble reveal effect.",
+    "attributes": {
+        "text": { "type": "string", "default": "24/7 COMMERCIAL HEATING" }
+    },
+    "supports": { "color": { "text": true }, "typography": { "fontSize": true } },
+    "render": "file:./render.php"
+}

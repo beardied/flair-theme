@@ -1,0 +1,93 @@
+{
+    "$schema": "https://schemas.wp.org/wp/6.5/theme.json",
+    "version": 2,
+    "settings": {
+        "appearanceTools": true,
+        "color": {
+            "defaultPalette": false,
+            "palette": [
+                { "color": "#050a14", "name": "Deep Navy", "slug": "deep-navy" },
+                { "color": "#0f1d3a", "name": "Navy Light", "slug": "navy-light" },
+                { "color": "#1e3a8a", "name": "Primary Blue", "slug": "primary-blue" },
+                { "color": "#3b82f6", "name": "Bright Blue", "slug": "bright-blue" },
+                { "color": "#ff2d55", "name": "Flair Red", "slug": "flair-red" },
+                { "color": "#ff6b35", "name": "Flair Orange", "slug": "flair-orange" },
+                { "color": "#f59e0b", "name": "Flair Gold", "slug": "flair-gold" },
+                { "color": "#ffffff", "name": "White", "slug": "white" },
+                { "color": "#faf8f5", "name": "Cream", "slug": "cream" },
+                { "color": "#e2e8f0", "name": "Light Gray", "slug": "light-gray" },
+                { "color": "#64748b", "name": "Muted", "slug": "muted" },
+                { "color": "#0f172a", "name": "Dark Slate", "slug": "dark-slate" }
+            ],
+            "gradients": [
+                { "gradient": "linear-gradient(135deg, #ff2d55 0%, #ff6b35 100%)", "name": "Flair Gradient", "slug": "flair-gradient" },
+                { "gradient": "linear-gradient(135deg, #1e3a8a 0%, #3b82f6 100%)", "name": "Blue Gradient", "slug": "blue-gradient" },
+                { "gradient": "linear-gradient(135deg, #050a14 0%, #0f1d3a 100%)", "name": "Navy Gradient", "slug": "navy-gradient" },
+                { "gradient": "linear-gradient(135deg, #ff6b35 0%, #f59e0b 100%)", "name": "Fire Gradient", "slug": "fire-gradient" }
+            ]
+        },
+        "typography": {
+            "fontFamilies": [
+                { "fontFamily": "'Plus Jakarta Sans', system-ui, -apple-system, sans-serif", "name": "Plus Jakarta Sans", "slug": "jakarta" },
+                { "fontFamily": "'Inter', system-ui, sans-serif", "name": "Inter", "slug": "inter" }
+            ],
+            "fontSizes": [
+                { "name": "Tiny", "size": "0.75rem", "slug": "tiny" },
+                { "name": "Small", "size": "0.875rem", "slug": "small" },
+                { "name": "Base", "size": "1rem", "slug": "base" },
+                { "name": "Large", "size": "1.25rem", "slug": "large" },
+                { "name": "XL", "size": "1.5rem", "slug": "xl" },
+                { "name": "2XL", "size": "2rem", "slug": "2xl" },
+                { "name": "3XL", "size": "3rem", "slug": "3xl" },
+                { "name": "4XL", "size": "4rem", "slug": "4xl" },
+                { "name": "Hero", "size": "clamp(3rem, 7vw, 6rem)", "slug": "hero" },
+                { "name": "Display", "size": "clamp(4rem, 10vw, 8rem)", "slug": "display" }
+            ]
+        },
+        "spacing": {
+            "units": ["px", "em", "rem", "vh", "vw", "%"],
+            "padding": true,
+            "margin": true,
+            "blockGap": true
+        },
+        "layout": {
+            "contentSize": "768px",
+            "wideSize": "1320px"
+        }
+    },
+    "styles": {
+        "color": {
+            "background": "#faf8f5",
+            "text": "#0f172a"
+        },
+        "typography": {
+            "fontFamily": "var(--wp--preset--font-family--jakarta)",
+            "fontSize": "1rem",
+            "lineHeight": "1.6"
+        },
+        "elements": {
+            "h1": {
+                "typography": { "fontSize": "var(--wp--preset--font-size--hero)", "fontWeight": "800", "lineHeight": "1.05" }
+            },
+            "h2": {
+                "typography": { "fontSize": "var(--wp--preset--font-size--4xl)", "fontWeight": "700", "lineHeight": "1.1" }
+            },
+            "h3": {
+                "typography": { "fontSize": "var(--wp--preset--font-size--3xl)", "fontWeight": "700", "lineHeight": "1.2" }
+            },
+            "h4": {
+                "typography": { "fontSize": "var(--wp--preset--font-size--2xl)", "fontWeight": "600", "lineHeight": "1.3" }
+            },
+            "link": {
+                "color": { "text": "var(--wp--preset--color--primary-blue)" }
+            }
+        }
+    },
+    "templateParts": [
+        { "name": "header", "area": "header" },
+        { "name": "footer", "area": "footer" }
+    ],
+    "customTemplates": [
+        { "name": "front-page", "title": "Front Page", "postTypes": ["page"] }
+    ]
+}

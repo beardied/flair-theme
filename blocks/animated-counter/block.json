@@ -1,0 +1,17 @@
+{
+    "$schema": "https://schemas.wp.org/wp/6.5/block.json",
+    "apiVersion": 3,
+    "name": "flair/animated-counter",
+    "version": "1.0.0",
+    "title": "Animated Counter",
+    "category": "flair",
+    "icon": "chart-line",
+    "description": "A number counter that animates on scroll.",
+    "attributes": {
+        "number": { "type": "string", "default": "15" },
+        "suffix": { "type": "string", "default": "+" },
+        "label": { "type": "string", "default": "Years Experience" }
+    },
+    "supports": { "color": { "background": true, "text": true }, "spacing": { "padding": true, "margin": true } },
+    "render": "file:./render.php"
+}
